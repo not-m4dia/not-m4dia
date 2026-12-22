@@ -15,4 +15,4 @@
 ![GitHub Views](https://gitviews.com/user/not-m4dia.svg?style=modern)
 
 [تا الان بهترین پروژم این بوده](https://github.com/not-m4dia/persianvm)
-![GitHub Views](https://gitviews.com/repo/not-m4dia/persianvm.svg?style=modern&label=%D9%88%DB%8C%D9%88+%D9%87%D8%A7%DB%8C+PersianVM)
+ ![GitHub Views](https://gitviews.com/repo/not-m4dia/persianvm.svg?style=modern&label=%D9%88+%D8%A7%D9%86%D9%82%D8%AF+%D9%88%DB%8C%D9%88+%D8%AF%D8%A7%D8%B4%D8%AA%D9%87)
