@@ -1,6 +1,5 @@
 # 💫 About Me:
-just a developer
-
+یه برنامه نویس معمولی
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/m4dia_98) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@m4dia_98) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/YA3IN_XD) 
@@ -13,6 +12,7 @@ just a developer
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=not-m4dia&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=not-m4dia&icon=0&color=0)](https://visitcount.itsvg.in)
+![GitHub Views](https://gitviews.com/user/not-m4dia.svg?style=modern)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![تا الان بهترین پروژم این بوده](https://github.com/not-m4dia/persianvm)
+
