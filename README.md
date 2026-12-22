@@ -14,5 +14,5 @@
 ---
 ![GitHub Views](https://gitviews.com/user/not-m4dia.svg?style=modern)
 
-![تا الان بهترین پروژم این بوده](https://github.com/not-m4dia/persianvm)
+[تا الان بهترین پروژم این بوده](https://github.com/not-m4dia/persianvm)
 
